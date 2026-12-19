@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>陶仙居 · 手机连接测试</title>
+<style>
+*{box-sizing:border-box}body{background:#f8f6ee;color:#162c27;font:16px/1.65 system-ui,sans-serif;margin:0;padding:24px 16px}main{max-width:440px;margin:5vh auto;background:#fffefa;border:1px solid #e7e2d7;border-radius:24px;padding:26px}header{display:flex;align-items:center;gap:10px;color:#105346;font-weight:700}img{width:44px}h1{font-size:25px;line-height:1.35;margin:24px 0 12px}ol{padding-left:21px}li{margin:10px 0}a,button{font:inherit;display:block;width:100%;padding:12px 10px;text-align:center;text-decoration:none;background:#115649;color:white;border:none;border-radius:14px;font-weight:700;margin-top:18px}button{color:#115649;background:#e8f1ed}p,small{color:#586b62}small{display:block;margin-top:16px}strong{color:#0c5747}
+</style>
+<script src="/check-phone.js" defer></script>
+</head><body><main>
+<header><img src="/food/tao.png" alt="">陶仙居 · 连接测试</header>
+<h1>已连到点餐电脑</h1>
+<ol><li>电脑网页已打开</li><li id="server">正在检查点餐服务…</li><li id="menu">正在读取在售菜单…</li></ol>
+<p id="note">如果检查一直未完成，请在手机自带浏览器中打开本页。</p>
+<a id="order" href="/#menu">查看菜单</a>
+<button id="again" type="button">重新检测</button>
+<small>此页不会提交订单或修改电脑网络设置。</small>
+</main></body></html>

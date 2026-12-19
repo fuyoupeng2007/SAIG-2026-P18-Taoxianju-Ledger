@@ -1,0 +1,172 @@
+.welcome-amount,
+.wallet-ticket {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: #fff2df;
+  padding: 14px;
+  border-radius: 14px;
+  margin: 12px 0;
+  color: #84391d;
+}
+.wallet-ticket {
+  justify-content: space-between;
+  font-size: 0.9em;
+  flex-wrap: wrap;
+  border: 1px solid #efd4ac;
+}
+.wallet-ticket.spent {
+  background: #f3f3ec;
+  color: #60685d;
+  border-color: #deded3;
+}
+.welcome-amount strong,
+.wallet-ticket strong {
+  font-size: 1.85em;
+  letter-spacing: -0.03em;
+}
+.wallet-ticket > div {
+  border-left: 1px dashed currentColor;
+  padding-left: 12px;
+  flex: 1;
+}
+.wallet-ticket > div small {
+  white-space: nowrap;
+  display: block;
+  margin-top: 5px;
+}
+.club-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+.club-metrics button {
+  display: block;
+  text-align: center;
+  padding: 12px 0;
+  border-radius: 12px;
+  background: #edf5ed;
+  color: #134c41;
+  font-size: 0.85em;
+}
+.club-metrics .picked {
+  background: #125545;
+  color: #fff;
+}
+.club-metrics strong {
+  display: block;
+  font-size: 1.5em;
+  margin-bottom: 6px;
+}
+.visit-bars {
+  display: flex;
+  gap: 4px;
+  max-width: 600px;
+}
+.visit-bars div {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  font-size: 12px;
+}
+.visit-bars i {
+  display: block;
+  width: 80%;
+  border-radius: 5px 5px 0 0;
+  background: #18725f;
+  margin: 4px 0;
+}
+.visit-bars div:nth-child(-n + 5) i {
+  background: #d8994c;
+}
+.starter-pack,
+.perks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+  margin: 14px 0;
+}
+.starter-pack > div {
+  display: grid;
+  place-content: center;
+  gap: 2px;
+  background: #fff1d7;
+  color: #803816;
+  font-size: 0.9em;
+  text-align: center;
+  padding: 10px 1px;
+  border-radius: 12px;
+  border: 1px solid #eed4a9;
+}
+.starter-pack b {
+  font-size: 1.85em;
+  line-height: 1.15;
+}
+.starter-pack small {
+  font-size: 0.82em;
+}
+.perks {
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+}
+.perks > div {
+  background: #ffffff9e;
+  border-radius: 12px;
+  padding: 12px;
+}
+.perks small,
+.pass-promo > small {
+  display: block;
+  line-height: 1.55;
+  margin-top: 5px;
+}
+.surface.pass-promo {
+  background: linear-gradient(125deg, #fff6e4, #ffe5af);
+  border-color: #efd3a0;
+  color: #5a341b;
+}
+.pass-promo .primary {
+  margin: 12px 0 4px;
+}
+.membercard.premium-card {
+  background: linear-gradient(130deg, #392412, #81501e);
+}
+.membercard.premium-card small {
+  color: #fff0d6;
+}
+.membercard .row h1 {
+  margin: 12px 0;
+}
+.membercard > small + .row {
+  margin-top: 12px;
+}
+.wallet-ticket > div small {
+  white-space: normal;
+}
+@media (max-width: 410px) {
+  .wallet-ticket {
+    padding: 10px;
+    gap: 7px;
+  }
+  .wallet-ticket strong {
+    font-size: 1.52em;
+  }
+  .wallet-ticket > div {
+    padding-left: 7px;
+  }
+}
+.membercard .pass-jump {
+  display: flex;
+  align-items: center;
+  background: #ffe6ac;
+  color: #664117;
+  border-radius: 22px;
+  font-size: 0.84em;
+  font-weight: 700;
+  margin-top: 12px;
+  padding: 8px 15px;
+  min-height: 38px;
+}

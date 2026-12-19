@@ -1,0 +1,25 @@
+{
+  "name": "taoxianju",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "start": "node start.js",
+    "shop": "node live.js",
+    "shop:build": "node release/web.mjs",
+    "shop:test": "node --test tests/live/*.test.js",
+    "shop:stop": "node live.js --stop",
+    "dev": "node start.js",
+    "build": "npm run build -w frontend",
+    "test": "node --test --test-isolation=none tests/*.test.js",
+    "test:browser": "node tests/browser.js",
+    "init-db": "node backend/db.js"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.55.0",
+    "prettier": "^3.5.0"
+  }
+}

@@ -1,0 +1,6 @@
+node_modules
+**/node_modules
+frontend/dist
+.git
+backend/data
+frontend/public

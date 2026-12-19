@@ -1,0 +1,117 @@
+.report-list {
+  margin: 14px 0;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.report-list h3 {
+  margin: 18px 0 8px;
+  font-size: 1em;
+}
+.report-list details,
+.report-line,
+.day-link {
+  padding: 10px 0;
+  border-top: 1px solid #dbe2da;
+}
+.report-list summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.report-line,
+.figures {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  justify-content: space-between;
+}
+.figures {
+  font-size: 0.9rem;
+  font-weight: 400;
+  padding: 8px 0;
+  justify-content: start;
+}
+.figures span {
+  white-space: nowrap;
+}
+.day-link {
+  display: block;
+  width: 100%;
+  text-align: left;
+  color: #165543;
+}
+.copy-plan {
+  background: #104d41;
+  color: white;
+  padding: 12px;
+  border-radius: 12px;
+  width: 100%;
+}
+
+.why-plan {
+  background: #f0f6f0;
+  color: #193f33;
+  padding: 16px;
+  border-radius: 16px;
+}
+.why-plan h3 {
+  font-size: 1.15em;
+  margin: 4px 0 12px;
+}
+.why-plan p {
+  margin: 5px 0 14px;
+  line-height: 1.7;
+}
+.why-plan p:last-child {
+  margin-bottom: 0;
+}
+.why-plan .stock-on-hand {
+  width: 90px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  border: 1px solid #a0bdac;
+  background: white;
+  color: #18362e;
+}
+.plan-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  align-items: end;
+  gap: 3px;
+  margin: 14px 0 18px;
+  text-align: center;
+}
+.plan-days span {
+  display: block;
+  width: 52%;
+  max-width: 32px;
+  margin: 3px auto;
+  border-radius: 5px 5px 1px 1px;
+  background: #81b29a;
+}
+.plan-days div:last-child span {
+  background: #0b6144;
+}
+.plan-days small {
+  font-size: clamp(10px, 2.6vw, 13px);
+}
+.report-list .receipt-note,
+.recent-note {
+  padding: 12px 14px;
+  color: #12573e;
+  background: #eef7ef;
+  border-radius: 12px;
+}
+.bad-line {
+  background: #fff1dd;
+  color: #75370c;
+  padding: 12px;
+  border-radius: 12px;
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+.book-input {
+  min-height: 94px;
+  resize: vertical;
+  font: inherit;
+  line-height: 1.6;
+}
