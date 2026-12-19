@@ -100,7 +100,7 @@ export default function Ledger() {
       <Desk no="18" title="收工账本" sub="一笔一核对，明早备料有依据。">
         <section className="panel compact">
           <h2>进入店主账户</h2>
-          <p>账目仅对当前账户可见，演示请新建独立账号。</p>
+          <p>账目仅对当前账户可见，演示请新建临时账号，账号至少 2 字，口令至少 8 位，请勿使用真实密码。</p>
           <label>
             店主账号
             <input value={name} onChange={(e) => N(e.target.value)} />
@@ -233,17 +233,17 @@ export default function Ledger() {
             <>
               <h2>口述记账 · 记入今天</h2>
               <p>
-                每次一笔，销售按菜单计价，采购请说总额。说完点结束，识别后请核对数量和金额。
+                每次一笔，销售按菜单计价，采购请说总额。可用浏览器语音识别，音频可能由浏览器服务处理。也可直接输入文字。
               </p>
               <button disabled={busy||recording} onClick={()=>{
   const Speech=(window as any).SpeechRecognition||(window as any).webkitSpeechRecognition
-  if(!Speech){M('?????????????????????');return}
+  if(!Speech){M('当前浏览器不支持语音，请使用下方文字输入。');return}
   const mic=new Speech();mic.lang='zh-CN'
   mic.onend=()=>lock(false)
-  mic.onerror=()=>M('????????????????')
-  mic.onresult=(e:any)=>act(async()=>{await preview(e.results[0][0].transcript.replace(/[??]/g,''))},true)
+  mic.onerror=()=>M('语音识别不可用，请使用文字输入。')
+  mic.onresult=(e:any)=>act(async()=>{await preview(e.results[0][0].transcript.replace(/[。，]/g,''))},true)
   mic.start();lock(true)
- }}>{recording?'??????????':'????'}</button>
+ }}>{recording?'正在听，请说一笔账…':'语音记账'}</button>
  {picks.length > 1 && (
                 <div className="strip">
                   {picks.map((s) => (
